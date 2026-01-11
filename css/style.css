@@ -1,0 +1,148 @@
+* {
+  box-sizing: border-box;
+}
+.container {
+  display: inline-block;
+  position: relative;
+  width: 1440px;
+  height: 1133px;
+  opacity: 1;
+  margin: 50px;
+}
+.top-side {
+  display: inline-block;
+  position: absolute;
+}
+.top-side img:first-child {
+  position: absolute;
+  display: inline-block;
+  width: 355px;
+  height: 296.6905822753906px;
+  opacity: 1;
+  top: 118px;
+  left: 71px;
+  gap: 56px;
+  margin-left: -86px;
+}
+.top-side img:last-child {
+  position: absolute;
+  display: inline-block;
+  width: 355px;
+  height: 296px;
+  opacity: 1;
+  top: 118px;
+  left: 1019px;
+  gap: 56px;
+  margin-left: 86px;
+}
+.content {
+  position: absolute;
+  display: inline-block;
+  text-align: center;
+  width: 698px;
+  height: 322px;
+  opacity: 1;
+  top: 110px;
+  left: 371px;
+  gap: 24px;
+}
+h1 {
+  width: 666px;
+  font-family: Times New Roman;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 72px;
+
+  line-height: 80px;
+  letter-spacing: 0%;
+  text-align: center;
+}
+p {
+  position: absolute;
+  width: 433px;
+  height: 64px;
+  text-align: center;
+  font-family: Times New Roman;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 32px;
+  left: 15%;
+  text-align: center;
+  top: 203px;
+}
+a {
+  position: absolute;
+  width: 698px;
+  height: 322px;
+
+  opacity: 1;
+  top: 319px;
+  left: -79px;
+  gap: 24px;
+}
+.btn {
+  position: absolute;
+  display: inline-block;
+  width: 121px;
+  height: 50px;
+  opacity: 1;
+  border-radius: 24px;
+  padding: 16px 32px;
+  background-color: #000000;
+  color: white;
+  text-align: center;
+  /* left: 41%; */
+  cursor: pointer;
+}
+.bottom-side {
+  position: absolute;
+  width: 1261px;
+  height: 582px;
+  top: 487px;
+  left: 90px;
+  opacity: 1;
+  transform: rotate(0deg);
+  text-align: center;
+}
+.column {
+  display: inline-block;
+  vertical-align: top;
+  margin: 0 15px;
+}
+.column img {
+  display: block;
+  width: 180px;
+  border-radius: 12px;
+  margin: 10px auto;
+  object-fit: cover;
+}
+.bottom-side p:last-of-type {
+  font-size: 14px;
+  line-height: 1.6;
+  text-align: left;
+  margin-bottom: 10px;
+  width: 105px;
+  height: 174px;
+  gap: 24px;
+  opacity: 1;
+  top: 276px;
+  left: 1013px;
+}
+.bottom-side img:first-of-type {
+  width: 180px;
+  height: 250;
+
+  opacity: 1;
+  top: 717px;
+  left: 90px;
+  border-radius: 16px;
+}
+.bottom-side p:first-of-type {
+  width: 177px;
+  height: 174px;
+  gap: 24px;
+
+  opacity: 1;
+  top: 272px;
+  left: 120px;
+}
